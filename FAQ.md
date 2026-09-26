@@ -1,0 +1,1 @@
+﻿FAQ - see docs/TROUBLESHOOTING.md
